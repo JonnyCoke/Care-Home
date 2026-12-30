@@ -1,3 +1,9 @@
+import heroLoungeImg from '../assets/images/hero_sanctuary_lounge_1798590576726.jpg';
+import compassionHandsImg from '../assets/images/compassion_hands_garden_1798590576417.jpg';
+import diningBistroImg from '../assets/images/dining_bistro_suite_1798590577608.jpg';
+import suiteBedroomImg from '../assets/images/suite_bedroom_terrace_1798590578603.jpg';
+import retirementCourtyardImg from '../assets/images/retirement_courtyard_1798590578815.jpg';
+import communityMusicImg from '../assets/images/community_music_room_1798590579177.jpg';
 import {
   CareHome,
   CommunityProgram,
@@ -11,12 +17,12 @@ export const PUBLIC_APP_URL =
   'https://ais-pre-afptyw4fzxy4i2buajexr7-974523684599.europe-west2.run.app';
 
 export const MEDIA_ASSETS = {
-  heroLounge: '/src/assets/images/hero_sanctuary_lounge_1798590576726.jpg',
-  compassionHands: '/src/assets/images/compassion_hands_garden_1798590576417.jpg',
-  diningBistro: '/src/assets/images/dining_bistro_suite_1798590577608.jpg',
-  suiteBedroom: '/src/assets/images/suite_bedroom_terrace_1798590578603.jpg',
-  retirementCourtyard: '/src/assets/images/retirement_courtyard_1798590578815.jpg',
-  communityMusic: '/src/assets/images/community_music_room_1798590579177.jpg',
+  heroLounge: heroLoungeImg,
+  compassionHands: compassionHandsImg,
+  diningBistro: diningBistroImg,
+  suiteBedroom: suiteBedroomImg,
+  retirementCourtyard: retirementCourtyardImg,
+  communityMusic: communityMusicImg,
 };
 
 /**
