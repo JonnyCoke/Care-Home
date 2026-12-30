@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Care",
+  "description": "Award-winning Top 20 luxury care homes, retirement living, and compassionate community support crafted with Swiss clarity and WCAG 2.1 AAA accessibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
